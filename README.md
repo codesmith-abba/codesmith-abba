@@ -24,7 +24,7 @@ I'm passionate about building AI-powered products, developer tools, and open-sou
 - 👯 I’m looking to collaborate on **Open Source projects, AI tools, and Developer Platforms**
 - 🤔 I’m looking for help with **Intent Language, compiler design, parser development, and building a community around the project**
 - 💬 Ask me about **AI, Python, Django, Software Engineering, Open Source, any project, collaboration, or hiring opportunities**
-- 📫 How to reach me: **codesmithabba@echowavs.com.com**
+- 📫 How to reach me: **codesmithabba@echowavs.com**
 
 ---
 
